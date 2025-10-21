@@ -1,6 +1,8 @@
 # Unity Auto-Refresh VS Code Extension
 
-Automatically triggers Unity Editor asset database refresh when C# scripts are saved. Designed specifically to solve Unity refresh issues on Arch Linux with Hyprland window manager.
+Automatically triggers Unity Editor asset database refresh when C# scripts are saved, ensuring scripts get recompiled.
+This is useful for certain linux distros that have issues with directory scanning or window managers that dont properly trigger unity's window on focus events.
+this is also useful if you just want your scripts recompiled immediately upon save rather than when refocusing the Unity window.
 
 ## Features
 
