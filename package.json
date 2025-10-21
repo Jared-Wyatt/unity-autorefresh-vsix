@@ -1,0 +1,54 @@
+{
+  "name": "unity-autorefresh",
+  "displayName": "Unity Auto-Refresh",
+  "description": "Automatically triggers Unity Editor asset database refresh when C# scripts are saved",
+  "version": "1.0.0",
+  "publisher": "unity-tools",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "unity",
+    "refresh",
+    "assets",
+    "csharp",
+    "gamedev"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unity-tools/unity-autorefresh-vsix.git"
+  },
+  "homepage": "https://github.com/unity-tools/unity-autorefresh-vsix#readme",
+  "bugs": {
+    "url": "https://github.com/unity-tools/unity-autorefresh-vsix/issues"
+  },
+  "activationEvents": [
+    "onLanguage:csharp"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Unity Auto-Refresh",
+      "properties": {
+        "unityAutoRefresh.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable Unity auto-refresh when C# files are saved"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^18.x",
+    "@types/vscode": "^1.60.0",
+    "typescript": "^4.9.0"
+  }
+}
